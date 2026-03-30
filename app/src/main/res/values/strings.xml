@@ -1,0 +1,20 @@
+﻿<resources>
+    <string name="app_name">Mundo das Bandeiras</string>
+    <string name="texto_boas_vindas">Digite seu nome e tente reconhecer cinco bandeiras sem repetir nenhuma rodada.</string>
+    <string name="dica_nome">Quem vai jogar?</string>
+    <string name="rotulo_botao_inicio">Iniciar desafio</string>
+    <string name="mensagem_nome_obrigatorio">Preencha seu nome antes de começar</string>
+    <string name="descricao_imagem_bandeira">Imagem da bandeira sorteada</string>
+    <string name="dica_resposta">Qual é este país?</string>
+    <string name="texto_confirmar">Conferir resposta</string>
+    <string name="texto_avancar">Próxima bandeira</string>
+    <string name="texto_encerrar">Ver placar</string>
+    <string name="mensagem_resposta_obrigatoria">Digite uma resposta para continuar</string>
+    <string name="mensagem_acerto">Resposta certa!</string>
+    <string name="mensagem_erro">Resposta incorreta. O certo era: %1$s</string>
+    <string name="texto_rodada">%1$d de %2$d</string>
+    <string name="titulo_encerramento">Resumo Final</string>
+    <string name="rotulo_jogador_final">Participante: %1$s</string>
+    <string name="rotulo_pontuacao_final">Pontuação total: %1$d pontos</string>
+    <string name="texto_reinicio">Jogar novamente</string>
+</resources>
